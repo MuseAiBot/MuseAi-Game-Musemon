@@ -13,6 +13,14 @@
 
 Shared-map pixel prototype built from the supplied handoff: invite-only email login, player presence, movement and server-issued markdown save tokens. Web frontend uses Vite + vanilla JS; backend uses Supabase; Android uses Capacitor; desktop uses Tauri 2.
 
+## Diagrams
+
+![MUSEMON platform stack](images/platform-stack.png)
+
+![MUSEMON login and presence flow](images/login-presence-flow.png)
+
+![MUSEMON save token flow](images/save-token-flow.png)
+
 Start with docs/DEPLOYMENT.md. Existing Supabase schemas require review before running the initial SQL. Nothing has been deployed or changed in your account.
 
 Run `npm install` and `npm run dev` for local web. An offline movement demo is available on the login screen.
