@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Game-Musemon
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "MUSEMON, the FED-OS Resistance — a shared-map pixel prototype with invite-only login, built on Vite and Supabase."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Game-Musemon"
+url: "https://museaibot.github.io/MuseAi-Game-Musemon/"
+license: MIT
+keywords:
+  - game
+  - musemon
+  - muse-ai
+  - museaibot
