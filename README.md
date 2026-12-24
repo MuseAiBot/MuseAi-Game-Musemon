@@ -1,6 +1,6 @@
 <div align="center">
 # MuseAi-Game-Musemon
-![Musemon hero banner](assets/hero.svg)
+
 
 > MUSEMON, the FED-OS Resistance — a shared-map pixel prototype with invite-only login, built on Vite and Supabase.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
